@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { BookOpen, CheckCircle2, ChevronDown, ChevronUp, GraduationCap, Search, Target } from 'lucide-react'
 
 type Lesson = { title: string; detail: string; key: string }
@@ -95,7 +95,8 @@ function FvgDiagram(){return <div className="rounded-xl border border-[#26383b] 
 export default function LearningAcademy(){
  const [active,setActive]=useState('01')
  const [query,setQuery]=useState('')
- const [done,setDone]=useState<string[]>([])
+ const [done,setDone]=useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem('mtmatrix-academy-completed')||'[]') as string[]}catch{return []}})
+ useEffect(()=>{localStorage.setItem('mtmatrix-academy-completed',JSON.stringify(done))},[done])
  const [showGlossary,setShowGlossary]=useState(false)
  const selected=modules.find(m=>m.level===active) ?? modules[0]
  const allLessons=modules.reduce((n,m)=>n+m.lessons.length,0)
