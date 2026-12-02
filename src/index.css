@@ -55,3 +55,51 @@ tbody tr:hover{background:#142941!important}
 .candle-up{fill:#27d9b5}
 .candle-down{fill:#ff7185}
 @media(max-width:640px){.shell{width:min(100% - 30px,1180px)}.section-pad{padding:68px 0}table{font-size:12px}}
+
+/* MT Matrix warm cream website theme */
+:root{color:#252b2b;background:#f6f0e4;color-scheme:light}
+body{background:#f6f0e4;color:#252b2b}
+.muted{color:#626b68}
+.green{color:#087f70}
+.eyebrow{color:#087f70}
+.grid-bg{background-color:#f6f0e4;background-image:linear-gradient(rgba(89,111,102,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(89,111,102,.09) 1px,transparent 1px)}
+.panel{background:#fffdf8;border:1px solid #d9d0bf;box-shadow:0 12px 32px rgba(58,48,30,.08)}
+.btn-primary{background:#087f70;color:#fff;box-shadow:0 5px 18px rgba(8,127,112,.16)}
+.btn-primary:hover{background:#096b60}
+.btn-secondary{border:1px solid #b9ad98;color:#293330;background:#fffdf8}
+.btn-secondary:hover{border-color:#087f70;background:#f0eade}
+.nav-link{color:#5d6661}
+.nav-link:hover,.nav-link.active{color:#087f70}
+.feature-icon{background:#e4f0e9;color:#087f70;border-color:#c5ddd0}
+.tag{border:1px solid #d5cbb9;color:#52605a;background:#f3eee4}
+input,select,textarea{color:#252b2b;background:#fffdf8;border:1px solid #cfc5b3}
+input::placeholder,textarea::placeholder{color:#8c9189}
+input:focus,select:focus,textarea:focus{border-color:#087f70;box-shadow:0 0 0 3px rgba(8,127,112,.12)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline-color:#087f70}
+table{border:1px solid #cfc5b3;background:#fffdf8}
+thead{background:#eee7d9}
+thead th{color:#303a35!important;border-bottom:1px solid #c8bda9;border-right:1px solid #d8cebd}
+tbody td{border-bottom:1px solid #ded6c8;border-right:1px solid #e5ddcf}
+tbody tr:hover{background:#f4efe5!important}
+.chart-line{stroke:#27d9b5}
+.candle-up{fill:#27d9b5}
+/* Replace dark page surfaces and text utilities throughout the site */
+header.sticky{background:rgba(250,247,239,.94)!important;border-color:#ded5c6!important}
+footer{background:#eae3d6!important;border-color:#d5cbbb!important}
+footer [class*="text-[#"]{color:#65706a!important}
+section[class*="bg-[#"],div[class*="bg-[#0"]{background-color:#f0eade!important}
+[class*="text-white"]{color:#26312d!important}
+[class*="text-[#9"],[class*="text-[#8"],[class*="text-[#7"],[class*="text-[#6"]{color:#66716b!important}
+[class*="border-[#1"],[class*="border-[#2"],[class*="border-[#3"]{border-color:#d8cebd!important}
+[class*="bg-[#0"],[class*="bg-[#1"]{background-color:#eee7d9!important}
+[class*="text-[#27d9b5]"]{color:#087f70!important}
+[class*="bg-[#27d9b5]"]{background-color:#087f70!important}
+/* Keep the chart preview intentionally dark for a trading-terminal feel */
+.panel.relative.overflow-hidden{background:linear-gradient(145deg,#132134,#0d1828)!important;border-color:#344862!important;color:#edf4ff!important}
+.panel.relative.overflow-hidden [class*="text-white"]{color:#edf4ff!important}
+.panel.relative.overflow-hidden [class*="text-[#8"],.panel.relative.overflow-hidden [class*="text-[#7"]{color:#a9b8cc!important}
+.panel.relative.overflow-hidden .tag{background:#172941;color:#c0d0e4;border-color:#405975}
+.panel.relative.overflow-hidden [class*="border-[#"]{border-color:#344862!important}
+.panel.relative.overflow-hidden .chart-line{stroke:#27d9b5}
+@media(max-width:640px){.shell{width:min(100% - 30px,1180px)}}
+
