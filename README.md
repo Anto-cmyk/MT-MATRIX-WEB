@@ -8,7 +8,7 @@ The website presents MT Matrix as an independent trading analysis application. *
 
 - Product overview and platform feature pages
 - Official Windows download centre linked to GitHub Releases
-- Searchable trading glossary with category filters
+- MT Matrix Learning Academy with a structured beginner-to-advanced curriculum, illustrated chart concepts and searchable glossary
 - Getting-started and educational documentation
 - About and trading risk-disclosure pages
 - Responsive dark interface
